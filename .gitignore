@@ -1,0 +1,15 @@
+# Ignore all cloned repositories
+core-platform/
+frontend/
+infrastructure/
+addons-official/
+addons-community/
+esphome/
+music-assistant/
+voice-ai/
+connectivity/
+community-tools/
+external-collab/
+
+# macOS
+.DS_Store
