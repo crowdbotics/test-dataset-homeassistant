@@ -1,3 +1,6 @@
+# Ignore detailed code facts (to avoid biasing analysis tools)
+code-facts.ignore
+
 # Ignore all cloned repositories
 core-platform/
 frontend/
